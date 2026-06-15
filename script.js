@@ -1,0 +1,1 @@
+// No JS needed - form handled by FormSubmit
